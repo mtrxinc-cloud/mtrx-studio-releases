@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/mtrx-studio-releases/app/sw.js', { scope: '/mtrx-studio-releases/app/' })})}

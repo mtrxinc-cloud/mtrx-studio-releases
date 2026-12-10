@@ -1,0 +1,1 @@
+import{r as e}from"./core-C9VaBKBY.js";async function t(){await e(`plugin:process|restart`)}export{t as relaunch};

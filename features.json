@@ -1,0 +1,8 @@
+[
+ {"area":"Write","title":"Lyrics that stay locked to the beat","items":[["Tap a line","The beat plays from a few bars before it, with a count-in."],["Bars and sections","Bar numbers in 8s and 16s, syllables beside every line, sections you can reorder or repeat."],["Never lose a line","Version history, a bank for loose punchlines and one-file backup."]]},
+ {"area":"Rhyme","title":"Find the word without leaving the verse","items":[["Highlighting","Matching sounds share a colour."],["Rhyme finder","Perfect, slant and multi-syllable rhymes, offline, in English."],["Your own words","Add slang to a personal rhyme dictionary."]]},
+ {"area":"Beat","title":"Bend the beat to your writing","items":[["Tempo and bar 1","Found automatically; tap, halve or double it yourself."],["Change the key","Without changing the speed."],["Several beats a song","Each keeps its own tempo, bar 1 and key."]]},
+ {"area":"Studio","title":"Record your voice over the beat","items":[["Tracks","Record takes on separate tracks and drag them into place."],["Your microphone","Choose the phone mic, USB or condenser, and set its level."],["Export","Save the full mix or each track as an audio file."]]},
+ {"area":"Perform","title":"Learn it, then deliver it","items":[["Performance mode","Large lyrics that scroll with the beat."],["Delivery marks","Mark breaths and stresses; long runs with nowhere to breathe are flagged."],["Memorise and freestyle","Practise without the page."]]},
+ {"area":"Private","title":"Your unreleased songs stay yours","items":[["On your device","Songs and recordings are saved on your device, not online."],["App lock","Keep unreleased material behind a lock."],["Tapes and status","Order tracks into tapes and mark each idea, writing, ready or recorded."]]}
+]
