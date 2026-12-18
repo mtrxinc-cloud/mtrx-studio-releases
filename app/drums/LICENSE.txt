@@ -1,0 +1,2 @@
+Drum samples from Sonic Pi (github.com/sonic-pi-net/sonic-pi, etc/samples), originally from freesound.org.
+Public domain, Creative Commons 0: http://creativecommons.org/publicdomain/zero/1.0/
